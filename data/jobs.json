@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:57:22.959744Z",
+  "generated_at": "2026-11-30T09:11:32.093519Z",
   "total": 56,
   "jobs": [
     {
@@ -576,7 +576,7 @@
     "lever:regrello": "ok: 0",
     "lever:quokka": "ok: 0",
     "lever:lucidworks": "ok: 3",
-    "lever:scaleway": "ok: 38",
+    "lever:scaleway": "ok: 36",
     "lever:metabase": "ok: 21",
     "lever:remofirst": "ok: 0",
     "lever:verifiable": "ok: 4",
