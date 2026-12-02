@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-01T16:46:52.626322Z",
-  "total": 55,
+  "generated_at": "2026-12-02T14:14:44.549498Z",
+  "total": 54,
   "jobs": [
+    {
+      "title": "DevOps Engineer",
+      "company": null,
+      "location": "North America / Remote",
+      "url": "https://wellfound.com/jobs/5153897-devops-engineer",
+      "source": "wellfound",
+      "description": "",
+      "posted_at": null,
+      "priority": 1
+    },
     {
       "title": "DevOps Engineer",
       "company": null,
@@ -46,16 +56,6 @@
       "title": "DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/4830790-devops-engineer",
-      "source": "wellfound",
-      "description": "",
-      "posted_at": null,
-      "priority": 1
-    },
-    {
-      "title": "DevOps Engineer",
-      "company": null,
-      "location": "North America / Remote",
       "url": "https://wellfound.com/jobs/4377646-devops-engineer",
       "source": "wellfound",
       "description": "",
@@ -63,10 +63,10 @@
       "priority": 1
     },
     {
-      "title": "DevOps Engineer II",
+      "title": "DevOps Engineer - Infrastructure",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/4772810-devops-engineer-ii",
+      "url": "https://wellfound.com/jobs/5159476-devops-engineer-infrastructure",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
@@ -123,26 +123,6 @@
       "priority": 1
     },
     {
-      "title": "Devops SRE Engineer",
-      "company": null,
-      "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/4335360-devops-sre-engineer",
-      "source": "wellfound",
-      "description": "",
-      "posted_at": null,
-      "priority": 1
-    },
-    {
-      "title": "Full-Stack DevOps Engineer",
-      "company": null,
-      "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/5101925-full-stack-devops-engineer",
-      "source": "wellfound",
-      "description": "",
-      "posted_at": null,
-      "priority": 1
-    },
-    {
       "title": "Lead DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
@@ -183,10 +163,10 @@
       "priority": 1
     },
     {
-      "title": "Senior DevOps Engineer",
+      "title": "Principal DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/5067156-senior-devops-engineer",
+      "url": "https://wellfound.com/jobs/4595080-principal-devops-engineer",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
@@ -196,7 +176,7 @@
       "title": "Senior DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/4562371-senior-devops-engineer",
+      "url": "https://wellfound.com/jobs/5067156-senior-devops-engineer",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
@@ -216,6 +196,16 @@
       "title": "Senior DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
+      "url": "https://wellfound.com/jobs/4562371-senior-devops-engineer",
+      "source": "wellfound",
+      "description": "",
+      "posted_at": null,
+      "priority": 1
+    },
+    {
+      "title": "Senior DevOps Engineer",
+      "company": null,
+      "location": "North America / Remote",
       "url": "https://wellfound.com/jobs/4607314-senior-devops-engineer",
       "source": "wellfound",
       "description": "",
@@ -226,17 +216,17 @@
       "title": "Senior DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/4903600-senior-devops-engineer",
+      "url": "https://wellfound.com/jobs/1596054-senior-devops-engineer",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
       "priority": 1
     },
     {
-      "title": "Senior Devops Engineer",
+      "title": "Senior DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/3985840-senior-devops-engineer",
+      "url": "https://wellfound.com/jobs/4903600-senior-devops-engineer",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
@@ -275,26 +265,6 @@
     {
       "title": "Junior Production Support/SRE Analyst ",
       "company": null,
-      "location": "Toronto, Ontario, Canada",
-      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4595152006",
-      "source": "greenhouse:mthreerecruitingportal",
-      "description": "",
-      "posted_at": null,
-      "priority": 3
-    },
-    {
-      "title": "Junior Production Support/SRE Analyst ",
-      "company": null,
-      "location": "Halifax, Nova Scotia, Canada",
-      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4668827006",
-      "source": "greenhouse:mthreerecruitingportal",
-      "description": "",
-      "posted_at": null,
-      "priority": 3
-    },
-    {
-      "title": "Junior Production Support/SRE Analyst ",
-      "company": null,
       "location": "Halifax, Nova Scotia, Canada",
       "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4455218006",
       "source": "greenhouse:mthreerecruitingportal",
@@ -313,10 +283,20 @@
       "priority": 3
     },
     {
-      "title": "Production Support Analyst /Site Reliability Engineer (SRE)",
+      "title": "Junior Production Support/SRE Analyst ",
       "company": null,
       "location": "Halifax, Nova Scotia, Canada",
-      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4696016006",
+      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4668827006",
+      "source": "greenhouse:mthreerecruitingportal",
+      "description": "",
+      "posted_at": null,
+      "priority": 3
+    },
+    {
+      "title": "Junior Production Support/SRE Analyst ",
+      "company": null,
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4595152006",
       "source": "greenhouse:mthreerecruitingportal",
       "description": "",
       "posted_at": null,
@@ -327,6 +307,16 @@
       "company": null,
       "location": "Halifax, Nova Scotia, Canada",
       "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4731990006",
+      "source": "greenhouse:mthreerecruitingportal",
+      "description": "",
+      "posted_at": null,
+      "priority": 3
+    },
+    {
+      "title": "Production Support Analyst /Site Reliability Engineer (SRE)",
+      "company": null,
+      "location": "Halifax, Nova Scotia, Canada",
+      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4696016006",
       "source": "greenhouse:mthreerecruitingportal",
       "description": "",
       "posted_at": null,
@@ -445,8 +435,8 @@
     {
       "title": "Production Support/SRE Analyst - Houston, New York",
       "company": null,
-      "location": "New York, NY",
-      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4713119006",
+      "location": "Houston, TX; New York, NY; USA",
+      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374341006",
       "source": "greenhouse:mthreerecruitingportal",
       "description": "",
       "posted_at": null,
@@ -455,8 +445,8 @@
     {
       "title": "Production Support/SRE Analyst - Houston, New York",
       "company": null,
-      "location": "Houston, TX; New York, NY; USA",
-      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374341006",
+      "location": "New York, NY",
+      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4713119006",
       "source": "greenhouse:mthreerecruitingportal",
       "description": "",
       "posted_at": null,
@@ -535,8 +525,8 @@
     {
       "title": "Site Reliability Engineer / Production Support Analyst",
       "company": null,
-      "location": "Salt Lake City, Utah, United States",
-      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4687363006",
+      "location": "USA",
+      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374788006",
       "source": "greenhouse:mthreerecruitingportal",
       "description": "",
       "posted_at": null,
@@ -545,8 +535,8 @@
     {
       "title": "Site Reliability Engineer / Production Support Analyst",
       "company": null,
-      "location": "USA",
-      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374788006",
+      "location": "Salt Lake City, Utah, United States",
+      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4687363006",
       "source": "greenhouse:mthreerecruitingportal",
       "description": "",
       "posted_at": null,
@@ -554,13 +544,13 @@
     }
   ],
   "sources_status": {
-    "wellfound": "ok: 24",
+    "wellfound": "ok: 23",
     "startup.jobs": "ok: 0",
     "workatastartup": "ok: 0",
-    "greenhouse:life360": "ok: 31",
+    "greenhouse:life360": "ok: 30",
     "greenhouse:altium": "ok: 0",
     "greenhouse:ingenious": "ok: 2",
-    "greenhouse:mthreerecruitingportal": "ok: 56",
+    "greenhouse:mthreerecruitingportal": "ok: 58",
     "greenhouse:tenet3": "ok: 6",
     "lever:brightedge": "ok: 19",
     "lever:regrello": "ok: 0",
@@ -574,7 +564,7 @@
     "workable:tetrascience": "ok: 38",
     "workable:systems-engineering-solutions-corporation": "ok: 24",
     "workable:squaredev": "ok: 2",
-    "workable:telestream": "ok: 2",
+    "workable:telestream": "ok: 4",
     "workable:prosync": "ok: 77",
     "workable:total-ai-systems": "ok: 0",
     "workable:clear-labs": "ok: 5",
