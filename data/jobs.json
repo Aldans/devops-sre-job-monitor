@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:20:32.847176Z",
+  "generated_at": "2026-12-06T23:00:41.010000Z",
   "total": 54,
   "jobs": [
     {
@@ -56,6 +56,16 @@
       "title": "DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
+      "url": "https://wellfound.com/jobs/4171847-devops-engineer",
+      "source": "wellfound",
+      "description": "",
+      "posted_at": null,
+      "priority": 1
+    },
+    {
+      "title": "DevOps Engineer",
+      "company": null,
+      "location": "North America / Remote",
       "url": "https://wellfound.com/jobs/4420331-devops-engineer",
       "source": "wellfound",
       "description": "",
@@ -66,7 +76,7 @@
       "title": "DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/4171847-devops-engineer",
+      "url": "https://wellfound.com/jobs/4830790-devops-engineer",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
@@ -203,26 +213,6 @@
       "priority": 1
     },
     {
-      "title": "Senior DevOps Engineer",
-      "company": null,
-      "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/4607314-senior-devops-engineer",
-      "source": "wellfound",
-      "description": "",
-      "posted_at": null,
-      "priority": 1
-    },
-    {
-      "title": "Senior DevOps Engineer, Platform Infrastructure",
-      "company": null,
-      "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/3776650-senior-devops-engineer-platform-infrastructure",
-      "source": "wellfound",
-      "description": "",
-      "posted_at": null,
-      "priority": 1
-    },
-    {
       "title": "Senior SRE/DevOps Engineer",
       "company": null,
       "location": "Global Remote",
@@ -237,6 +227,16 @@
       "company": null,
       "location": "North America / Remote",
       "url": "https://wellfound.com/jobs/5133030-sr-devops-engineer",
+      "source": "wellfound",
+      "description": "",
+      "posted_at": null,
+      "priority": 1
+    },
+    {
+      "title": "Sr DevOps Engineer",
+      "company": null,
+      "location": "North America / Remote",
+      "url": "https://wellfound.com/jobs/5240630-sr-devops-engineer",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
