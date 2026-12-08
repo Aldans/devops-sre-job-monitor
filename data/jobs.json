@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:30:11.055593Z",
+  "generated_at": "2026-12-08T11:25:32.971709Z",
   "total": 54,
   "jobs": [
     {
@@ -549,14 +549,14 @@
     "workatastartup": "ok: 0",
     "greenhouse:life360": "ok: 32",
     "greenhouse:altium": "ok: 0",
-    "greenhouse:ingenious": "ok: 2",
+    "greenhouse:ingenious": "ok: 1",
     "greenhouse:mthreerecruitingportal": "ok: 60",
     "greenhouse:tenet3": "ok: 6",
     "lever:brightedge": "ok: 18",
     "lever:regrello": "ok: 0",
     "lever:quokka": "ok: 0",
     "lever:lucidworks": "ok: 3",
-    "lever:scaleway": "ok: 38",
+    "lever:scaleway": "ok: 39",
     "lever:metabase": "ok: 21",
     "lever:remofirst": "ok: 0",
     "lever:verifiable": "ok: 3",
@@ -567,7 +567,7 @@
     "workable:telestream": "ok: 1",
     "workable:prosync": "ok: 100",
     "workable:total-ai-systems": "ok: 0",
-    "workable:clear-labs": "ok: 5",
+    "workable:clear-labs": "ok: 2",
     "workable:reversinglabs": "ok: 10"
   }
 }
