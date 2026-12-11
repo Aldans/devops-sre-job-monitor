@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T08:16:56.933603Z",
-  "total": 56,
+  "generated_at": "2026-12-11T15:54:59.359819Z",
+  "total": 55,
   "jobs": [
     {
       "title": "DevOps Engineer",
@@ -285,8 +285,8 @@
     {
       "title": "Junior Production Support/SRE Analyst ",
       "company": null,
-      "location": "Toronto, Ontario, Canada",
-      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4595152006",
+      "location": "Halifax, Nova Scotia, Canada",
+      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4668827006",
       "source": "greenhouse:mthreerecruitingportal",
       "description": "",
       "posted_at": null,
@@ -306,7 +306,7 @@
       "title": "Junior Production Support/SRE Analyst ",
       "company": null,
       "location": "Toronto, Ontario, Canada",
-      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4683660006",
+      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4595152006",
       "source": "greenhouse:mthreerecruitingportal",
       "description": "",
       "posted_at": null,
@@ -315,8 +315,8 @@
     {
       "title": "Junior Production Support/SRE Analyst ",
       "company": null,
-      "location": "Halifax, Nova Scotia, Canada",
-      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4668827006",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4683660006",
       "source": "greenhouse:mthreerecruitingportal",
       "description": "",
       "posted_at": null,
@@ -453,16 +453,6 @@
       "priority": 4
     },
     {
-      "title": "Senior Microsoft Platform Engineer",
-      "company": null,
-      "location": null,
-      "url": "https://apply.workable.com/j/C79F04C120",
-      "source": "workable:systems-engineering-solutions-corporation",
-      "description": "",
-      "posted_at": null,
-      "priority": 4
-    },
-    {
       "title": "Senior Software Engineer - Kubernetes Specialist",
       "company": null,
       "location": "Paris",
@@ -575,19 +565,19 @@
     "lever:brightedge": "ok: 18",
     "lever:regrello": "ok: 0",
     "lever:quokka": "ok: 0",
-    "lever:lucidworks": "ok: 3",
-    "lever:scaleway": "ok: 35",
+    "lever:lucidworks": "ok: 4",
+    "lever:scaleway": "ok: 36",
     "lever:metabase": "ok: 21",
     "lever:remofirst": "ok: 0",
     "lever:verifiable": "ok: 2",
     "lever:safetyculture-2": "ok: 0",
     "workable:tetrascience": "ok: 41",
-    "workable:systems-engineering-solutions-corporation": "ok: 26",
+    "workable:systems-engineering-solutions-corporation": "ok: 25",
     "workable:squaredev": "ok: 2",
     "workable:telestream": "ok: 1",
     "workable:prosync": "ok: 101",
     "workable:total-ai-systems": "ok: 0",
     "workable:clear-labs": "ok: 2",
-    "workable:reversinglabs": "ok: 11"
+    "workable:reversinglabs": "ok: 8"
   }
 }
