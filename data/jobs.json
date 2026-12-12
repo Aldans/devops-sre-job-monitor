@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:54:59.359819Z",
+  "generated_at": "2026-12-12T08:31:00.913930Z",
   "total": 55,
   "jobs": [
     {
@@ -46,6 +46,16 @@
       "title": "DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
+      "url": "https://wellfound.com/jobs/3074977-devops-engineer",
+      "source": "wellfound",
+      "description": "",
+      "posted_at": null,
+      "priority": 1
+    },
+    {
+      "title": "DevOps Engineer",
+      "company": null,
+      "location": "North America / Remote",
       "url": "https://wellfound.com/jobs/5195100-devops-engineer",
       "source": "wellfound",
       "description": "",
@@ -66,27 +76,7 @@
       "title": "DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/3074977-devops-engineer",
-      "source": "wellfound",
-      "description": "",
-      "posted_at": null,
-      "priority": 1
-    },
-    {
-      "title": "DevOps Engineer",
-      "company": null,
-      "location": "North America / Remote",
       "url": "https://wellfound.com/jobs/4171847-devops-engineer",
-      "source": "wellfound",
-      "description": "",
-      "posted_at": null,
-      "priority": 1
-    },
-    {
-      "title": "DevOps Engineer",
-      "company": null,
-      "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/4830790-devops-engineer",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
@@ -97,6 +87,16 @@
       "company": null,
       "location": "North America / Remote",
       "url": "https://wellfound.com/jobs/5159476-devops-engineer-infrastructure",
+      "source": "wellfound",
+      "description": "",
+      "posted_at": null,
+      "priority": 1
+    },
+    {
+      "title": "DevOps Engineer I",
+      "company": null,
+      "location": "North America / Remote",
+      "url": "https://wellfound.com/jobs/5267010-devops-engineer-i",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
@@ -163,10 +163,10 @@
       "priority": 1
     },
     {
-      "title": "MLOps / DevOps Engineer – AI Infrastructure",
+      "title": "Principal DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/5134460-mlops-devops-engineer-ai-infrastructure",
+      "url": "https://wellfound.com/jobs/4595080-principal-devops-engineer",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
@@ -176,7 +176,7 @@
       "title": "Principal DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/4595080-principal-devops-engineer",
+      "url": "https://wellfound.com/jobs/4523962-principal-devops-engineer",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
@@ -213,6 +213,16 @@
       "priority": 1
     },
     {
+      "title": "Senior DevOps Engineer",
+      "company": null,
+      "location": "North America / Remote",
+      "url": "https://wellfound.com/jobs/3346540-senior-devops-engineer",
+      "source": "wellfound",
+      "description": "",
+      "posted_at": null,
+      "priority": 1
+    },
+    {
       "title": "Senior SRE/DevOps Engineer",
       "company": null,
       "location": "Global Remote",
@@ -233,20 +243,10 @@
       "priority": 1
     },
     {
-      "title": "Senior Staff DevOps Engineer",
-      "company": null,
-      "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/5300070-senior-staff-devops-engineer",
-      "source": "wellfound",
-      "description": "",
-      "posted_at": null,
-      "priority": 1
-    },
-    {
       "title": "Sr DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/5240630-sr-devops-engineer",
+      "url": "https://wellfound.com/jobs/5133030-sr-devops-engineer",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
@@ -557,7 +557,7 @@
     "wellfound": "ok: 24",
     "startup.jobs": "ok: 0",
     "workatastartup": "ok: 0",
-    "greenhouse:life360": "ok: 31",
+    "greenhouse:life360": "ok: 34",
     "greenhouse:altium": "ok: 0",
     "greenhouse:ingenious": "ok: 1",
     "greenhouse:mthreerecruitingportal": "ok: 63",
@@ -572,10 +572,10 @@
     "lever:verifiable": "ok: 2",
     "lever:safetyculture-2": "ok: 0",
     "workable:tetrascience": "ok: 41",
-    "workable:systems-engineering-solutions-corporation": "ok: 25",
+    "workable:systems-engineering-solutions-corporation": "ok: 24",
     "workable:squaredev": "ok: 2",
     "workable:telestream": "ok: 1",
-    "workable:prosync": "ok: 101",
+    "workable:prosync": "ok: 99",
     "workable:total-ai-systems": "ok: 0",
     "workable:clear-labs": "ok: 2",
     "workable:reversinglabs": "ok: 8"
