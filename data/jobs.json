@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T06:40:51.457774Z",
+  "generated_at": "2026-12-13T13:57:45.881262Z",
   "total": 55,
   "jobs": [
     {
@@ -153,16 +153,6 @@
       "priority": 1
     },
     {
-      "title": "Lead DevOps Engineer",
-      "company": null,
-      "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/4493328-lead-devops-engineer",
-      "source": "wellfound",
-      "description": "",
-      "posted_at": null,
-      "priority": 1
-    },
-    {
       "title": "Principal DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
@@ -206,7 +196,7 @@
       "title": "Senior DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/4562371-senior-devops-engineer",
+      "url": "https://wellfound.com/jobs/3346540-senior-devops-engineer",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
@@ -216,7 +206,17 @@
       "title": "Senior DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/3346540-senior-devops-engineer",
+      "url": "https://wellfound.com/jobs/4562371-senior-devops-engineer",
+      "source": "wellfound",
+      "description": "",
+      "posted_at": null,
+      "priority": 1
+    },
+    {
+      "title": "Senior Devops Engineer",
+      "company": null,
+      "location": "North America / Remote",
+      "url": "https://wellfound.com/jobs/4504260-senior-devops-engineer",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
