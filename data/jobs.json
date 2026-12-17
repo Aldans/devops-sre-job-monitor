@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:17:47.151805Z",
+  "generated_at": "2026-12-17T06:44:17.166757Z",
   "total": 56,
   "jobs": [
     {
@@ -567,7 +567,7 @@
     "wellfound": "ok: 24",
     "startup.jobs": "ok: 0",
     "workatastartup": "ok: 0",
-    "greenhouse:life360": "ok: 38",
+    "greenhouse:life360": "ok: 40",
     "greenhouse:altium": "ok: 0",
     "greenhouse:ingenious": "ok: 1",
     "greenhouse:mthreerecruitingportal": "ok: 62",
