@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:52:37.052392Z",
+  "generated_at": "2026-12-24T21:45:10.657250Z",
   "total": 57,
   "jobs": [
     {
@@ -592,10 +592,10 @@
     "lever:verifiable": "ok: 1",
     "lever:safetyculture-2": "ok: 0",
     "workable:tetrascience": "ok: 37",
-    "workable:systems-engineering-solutions-corporation": "ok: 26",
+    "workable:systems-engineering-solutions-corporation": "ok: 25",
     "workable:squaredev": "ok: 2",
     "workable:telestream": "ok: 1",
-    "workable:prosync": "ok: 93",
+    "workable:prosync": "ok: 94",
     "workable:total-ai-systems": "ok: 0",
     "workable:clear-labs": "ok: 0",
     "workable:reversinglabs": "ok: 9"
