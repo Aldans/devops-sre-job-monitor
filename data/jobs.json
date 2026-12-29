@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T07:33:09.779521Z",
-  "total": 56,
+  "generated_at": "2026-12-29T00:50:08.102583Z",
+  "total": 57,
   "jobs": [
     {
       "title": "DevOps Engineer",
@@ -56,7 +56,7 @@
       "title": "DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/4420331-devops-engineer",
+      "url": "https://wellfound.com/jobs/5192532-devops-engineer",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
@@ -66,7 +66,7 @@
       "title": "DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/5192532-devops-engineer",
+      "url": "https://wellfound.com/jobs/4420331-devops-engineer",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
@@ -163,10 +163,10 @@
       "priority": 1
     },
     {
-      "title": "Lead DevOps Engineer",
+      "title": "Principal DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/4493328-lead-devops-engineer",
+      "url": "https://wellfound.com/jobs/4523962-principal-devops-engineer",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
@@ -176,7 +176,17 @@
       "title": "Principal DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/4523962-principal-devops-engineer",
+      "url": "https://wellfound.com/jobs/4595080-principal-devops-engineer",
+      "source": "wellfound",
+      "description": "",
+      "posted_at": null,
+      "priority": 1
+    },
+    {
+      "title": "Senior DevOps Engineer",
+      "company": null,
+      "location": "North America / Remote",
+      "url": "https://wellfound.com/jobs/3346540-senior-devops-engineer",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
@@ -196,17 +206,7 @@
       "title": "Senior DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/5067156-senior-devops-engineer",
-      "source": "wellfound",
-      "description": "",
-      "posted_at": null,
-      "priority": 1
-    },
-    {
-      "title": "Senior DevOps Engineer",
-      "company": null,
-      "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/3346540-senior-devops-engineer",
+      "url": "https://wellfound.com/jobs/4607314-senior-devops-engineer",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
@@ -268,6 +268,16 @@
       "location": "Remote, USA",
       "url": "https://job-boards.greenhouse.io/life360/jobs/8936492002",
       "source": "greenhouse:life360",
+      "description": "",
+      "posted_at": null,
+      "priority": 1
+    },
+    {
+      "title": "Staff DevOps Engineer",
+      "company": null,
+      "location": "North America / Remote",
+      "url": "https://wellfound.com/jobs/5170782-staff-devops-engineer",
+      "source": "wellfound",
       "description": "",
       "posted_at": null,
       "priority": 1
@@ -564,7 +574,7 @@
     }
   ],
   "sources_status": {
-    "wellfound": "ok: 23",
+    "wellfound": "ok: 24",
     "startup.jobs": "ok: 0",
     "workatastartup": "ok: 0",
     "greenhouse:life360": "ok: 37",
@@ -572,7 +582,7 @@
     "greenhouse:ingenious": "ok: 1",
     "greenhouse:mthreerecruitingportal": "ok: 58",
     "greenhouse:tenet3": "ok: 5",
-    "lever:brightedge": "ok: 18",
+    "lever:brightedge": "ok: 15",
     "lever:regrello": "ok: 0",
     "lever:quokka": "ok: 0",
     "lever:lucidworks": "ok: 4",
@@ -588,6 +598,6 @@
     "workable:prosync": "ok: 94",
     "workable:total-ai-systems": "ok: 0",
     "workable:clear-labs": "ok: 0",
-    "workable:reversinglabs": "ok: 9"
+    "workable:reversinglabs": "ok: 12"
   }
 }
