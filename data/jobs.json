@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:31:07.696309Z",
+  "generated_at": "2026-12-31T22:26:22.484061Z",
   "total": 59,
   "jobs": [
     {
@@ -186,7 +186,7 @@
       "title": "Senior DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/4562371-senior-devops-engineer",
+      "url": "https://wellfound.com/jobs/4756804-senior-devops-engineer",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
@@ -196,7 +196,7 @@
       "title": "Senior DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/5067156-senior-devops-engineer",
+      "url": "https://wellfound.com/jobs/4562371-senior-devops-engineer",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
@@ -216,7 +216,7 @@
       "title": "Senior DevOps Engineer",
       "company": null,
       "location": "North America / Remote",
-      "url": "https://wellfound.com/jobs/5170220-senior-devops-engineer",
+      "url": "https://wellfound.com/jobs/5067156-senior-devops-engineer",
       "source": "wellfound",
       "description": "",
       "posted_at": null,
@@ -611,7 +611,7 @@
     "lever:remofirst": "ok: 0",
     "lever:verifiable": "ok: 1",
     "lever:safetyculture-2": "ok: 0",
-    "workable:tetrascience": "ok: 37",
+    "workable:tetrascience": "ok: 39",
     "workable:systems-engineering-solutions-corporation": "ok: 25",
     "workable:squaredev": "ok: 2",
     "workable:telestream": "ok: 1",
